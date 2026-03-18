@@ -4,34 +4,33 @@ The Store Controller process can be used by a Data Management Site (DMS) to auto
 
 ## Store Controller: Create Store
 
-The Store-Controller is used at a DMS to prepare a FHIR Store and send back as a result the url where the Fhir Store can be reached. This process performs the following steps:
+The Store-Controller: Create Store Process is used at a DMS to prepare a FHIR Store and send back as a result the url where the Fhir Store can be reached. This process performs the following steps:
 
 <picture>
   <source srcset="figures/store-controller-create.png">
   <img alt="Store-Controller: Process Figure" src="figures/store-controller-create.png">
 </picture>
 
-- Start the Store Controller Process at the DMS.
-- Extract the Project ID information from the starting task.
+- Start the Store Create Process at the DMS.
+- Extract the Project ID information from the starting task, create a storeID based on the Project ID.
 - Clone the current state of the git repository where the Helm Charts of the Fhir stores are located. Modify the chart with the new request project id value to request the creation of a FHIR Store and its corresponding Database. Commit the changes to the repository.
 - Wait for the configured time so the CI/CD pipeline that reads the Helm Chart to update the deployment in the Environment.
-- Check if the store was successfully created. If not wait for the configure time. If yes continue.
+- Check if the store was successfully created. If not wait for the configured time. If yes continue.
 - Send the URL of the created FHIR Store back to the requesting Process.
 
 ## Store Controller: Delete Store
 
-The Store-Controller is used at a DMS to prepare a FHIR Store and send back as a result the url where the Fhir Store can be reached. This process performs the following steps:
+The Store-Controller: Delete Store Process is used at a DMS to remove a FHIR Store from the Kubernetes environment. This process performs the following steps:
 
 <picture>
   <source srcset="figures/store-controller-create.png">
-  <img alt="Store-Controller: Process Figure" src="figures/store-controller-create.png">
+  <img alt="Store-Controller: Process Figure" src="figures/store-controller-delete.png">
 </picture>
 
-- Start the Store Controller Process at the DMS.
-- Extract the Project ID information from the starting task.
-- Clone the current state of the git repository where the Helm Charts of the Fhir stores are located. Modify the chart with the new request project id value to request the creation of a FHIR Store and its corresponding Database. Commit the changes to the repository.
+- Start the Delete Store Process at the DMS.
+- Extract the Project ID information from the starting task, create a storeID based on the Project ID.
+- Clone the current state of the git repository where the Helm Charts of the FHIR stores are located. 
+  Modify the chart by removing the storeID value to indicate the removal of the FHIR Store and its corresponding Database. Commit the changes to the repository.
 - Wait for the configured time so the CI/CD pipeline that reads the Helm Chart to update the deployment in the Environment.
-- Check if the store was successfully created. If not wait for the configure time. If yes continue.
-- Send the URL of the created FHIR Store back to the requesting Process.
-
-git@github.com:medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller.wiki.git
+- Check if the store was successfully removed. If not wait for the configure time. If yes continue.
+- The process ends.

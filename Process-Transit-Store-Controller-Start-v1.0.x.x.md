@@ -23,7 +23,7 @@ fhir-stores/
 └── templates/          # The actual manifest templates
 ```
 
-In the examples folder there is an example helm chart.
+In the [examples folder](https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/tree/develop/examples/fhir-stores) there is an example helm chart.
 
 ## DMS: Start Store Create Process
 

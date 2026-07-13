@@ -7,7 +7,7 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 
 ## Deployment
 
-- Add the [mii-store-controller-1.0.0.2.jar](https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/releases/download/v1.0.0/mii-store-controller-1.0.0.1.jar) to the DSF BPE folder `/opt/bpe/process`:
+- Add the [mii-store-controller-1.0.0.3.jar](https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/releases/download/v1.0.0.3/mii-store-controller-1.0.0.3.jar) to the DSF BPE folder `/opt/bpe/process`:
 
   ```
    wget https://github.com/medizininformatik-initiative/dsf-plugin-transit-fhirstorecontroller/releases/download/v1.0.0/mii-store-controller-1.0.0.1.jar

@@ -23,7 +23,7 @@ The Store-Controller: Create Store Process is used at a DMS to prepare a FHIR St
 The Store-Controller: Delete Store Process is used at a DMS to remove a FHIR Store from the Kubernetes environment. This process performs the following steps:
 
 <picture>
-  <source srcset="figures/store-controller-create.png">
+  <source srcset="figures/store-controller-delete.png">
   <img alt="Store-Controller: Process Figure" src="figures/store-controller-delete.png">
 </picture>
 

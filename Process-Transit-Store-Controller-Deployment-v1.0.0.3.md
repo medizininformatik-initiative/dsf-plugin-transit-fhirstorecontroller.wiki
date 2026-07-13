@@ -27,4 +27,4 @@ Deploying the data-sharing process plugin to the DSF involves copying the proces
 
 ## Preparations & Starting the Store Controller Process
 
-- How to prepare the DMS Kubernetes Environment before creating a FHIR Store and how to start the Store Controller process at a DMS is described [here](Process-Transit-Store-Controller-Start-v1.0.x.x).
+- How to prepare the DMS Kubernetes Environment before creating a FHIR Store and how to start the Store Controller process at a DMS is described [here](Process-Transit-Store-Controller-Start-v1.0.0.3).

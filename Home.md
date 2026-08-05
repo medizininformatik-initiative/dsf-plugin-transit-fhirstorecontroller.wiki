@@ -1,9 +1,7 @@
 # MII Process Transit Store Controller
 
-<!--
 ## Quick Start Guide
 - [Quick Start Guide](Quick-Start-Guide)
--->
 
 ## v1.0.0.3 (DSF v2.1)
 

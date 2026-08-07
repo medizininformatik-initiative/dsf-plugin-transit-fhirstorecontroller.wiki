@@ -4,7 +4,7 @@
 
 - A **DSF** installation of version 2.0.0 or higher. An installation guide can be found [here](https://dsf.dev/operations/latest/install.html).
 - **dsf-plugin-transit-dmu** of version v1.0.0.2 can be found [here](https://github.com/medizininformatik-initiative/dsf-plugin-transit-dmu)
-- The Kubernetes templates provided in this guide are designed for use with the **CloudNativePG (CNPG)** Kubernetes operator, which is available [here](https://cloudnative-pg.io/). If you prefer to use a different PostgreSQL operator or manage PostgreSQL without an operator, the templates must be adapted accordingly.
+- The Helm chart templates provided in this guide are designed for use with the **CloudNativePG (CNPG)** Kubernetes operator, which is available [here](https://cloudnative-pg.io/). If you prefer to use a different PostgreSQL operator or manage PostgreSQL without an operator, the templates must be adapted accordingly.
 
 ## Step 1: Deploy Processes
 Three processes have to be deployed in DSF for the dsf-plugin-transit-firestorecontroller to work.
